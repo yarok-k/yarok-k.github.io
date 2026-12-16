@@ -1,0 +1,11 @@
+#scroll-loadline {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 4px;
+    background: #2563eb;
+    z-index: 9999;
+    pointer-events: none;
+    transition: width 0.08s linear;
+}
