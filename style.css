@@ -10,9 +10,27 @@
     transition: width 0.08s linear;
 }
 #area {
-    border-radius: 30;
-    margin: 10;
+    border-radius: 30px;
+    margin: 10px;
+    padding: 20px;
     background-color: gray;
+}
+.me > div {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+.me img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 20px;
+    flex-shrink: 0;
+}
+.me_infopole {
+    flex: 1;
+    min-width: 240px;
 }
 body {
     background-color: darkgray;
