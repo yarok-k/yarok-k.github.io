@@ -22,8 +22,8 @@
 }
 .me-photo {
     position: relative;
-    width: 220px;
-    flex-shrink: 0;
+    flex: 1;
+    min-width: 0;
 }
 .me-photo img {
     position: absolute;
@@ -42,9 +42,9 @@
         flex-direction: column;
     }
     .me-photo {
+        flex: none;
         width: 100%;
-        max-width: 240px;
-        height: 240px;
+        height: 260px;
     }
 }
 body {
