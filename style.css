@@ -9,3 +9,7 @@
     pointer-events: none;
     transition: width 0.08s linear;
 }
+#area {
+    border-radius: 30;
+    margin: 10;
+}
